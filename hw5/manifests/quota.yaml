@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hw5-quota
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: one-pod
+  namespace: hw5-quota
+spec:
+  hard:
+    pods: "1"

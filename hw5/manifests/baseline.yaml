@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: baseline
+  namespace: hw5
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: compute
+          image: hh-skills-hw5:v2
+          imagePullPolicy: Never
+          args: [baseline]
+          envFrom:
+            - secretRef: {name: s3-credentials}
+            - configMapRef: {name: s3-settings}
+          resources:
+            requests: {cpu: 250m, memory: 64Mi}
+            limits: {cpu: "1", memory: 256Mi}

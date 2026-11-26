@@ -1,0 +1,16 @@
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hw5-low
+value: -100
+globalDefault: false
+description: Low priority experimental tasks only
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hw5-high
+value: -50
+globalDefault: false
+preemptionPolicy: PreemptLowerPriority
+description: Higher than hw5-low, lower than storage and system pods

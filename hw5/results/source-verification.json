@@ -1,0 +1,27 @@
+{
+  "devops": 222,
+  "unique": {
+    "1": 225,
+    "2": 2251,
+    "3": 11112
+  },
+  "occurrences": {
+    "1": 1299,
+    "2": 6276,
+    "3": 23668
+  },
+  "csv_sha256": {
+    "1": "fdf95315a238b381291f6a0fde401fae6a51c9c1a00332a9c36047a0c8d29253",
+    "2": "f11299b4023b82bdde080453c8bdae992908d76336c32d2f61419901c85a66dd",
+    "3": "1608d6c784ae53855b8215065720045ba2177007b6a2979a097fd4420cc32a1e"
+  },
+  "records": 10000,
+  "bytes": 53754299,
+  "sha256": "2dddd951dfac058a163a5b4722689adac16b3ad8ca14a0c2ab309ac8fab2a752",
+  "mapper_sha256": "a9a68c2b4303c65f64b5784225dbbbd8e56436aa84c74a4d20b87826d23f8c75",
+  "baseline_equal": {
+    "skills": true,
+    "pairs": true,
+    "triples": true
+  }
+}

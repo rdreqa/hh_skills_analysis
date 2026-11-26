@@ -1,0 +1,47 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 471B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.12-slim
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.12-slim
+#2 DONE 1.3s
+
+#4 [internal] load build context
+#4 transferring context: 20.82kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/python:3.12.12-slim@sha256:f3fa41d74a768c2fce8016b98c191ae8c1bacd8f1152870a3f9f87d350920b7c
+#5 resolve docker.io/library/python:3.12.12-slim@sha256:f3fa41d74a768c2fce8016b98c191ae8c1bacd8f1152870a3f9f87d350920b7c 0.0s done
+#5 DONE 0.0s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY hw5/requirements.txt /app/requirements.txt
+#7 CACHED
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/6] COPY mapreduce.py /app/mapreduce.py
+#9 CACHED
+
+#10 [6/6] COPY hw5/src/ /app/
+#10 DONE 0.3s
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 exporting manifest sha256:fb1bcfe50acfe184495e9a34332446adf590a4a9efb3139700d8f6862293d142 0.0s done
+#11 exporting config sha256:55b7d5008ec2ba29195235b0f31b29c94032f6188cd6389fa114a2aa7c892da9 done
+#11 exporting attestation manifest sha256:ea683750f297f95d384613f847ec0aa7ac09a5f7e8d815e44d8aad31e1a60d85 done
+#11 exporting manifest list sha256:415ff13c915af1cd16fbccd70f49a40c168bf1f2d0ac915388037abf18ce848d done
+#11 naming to docker.io/library/hh-skills-hw5:v2 done
+#11 unpacking to docker.io/library/hh-skills-hw5:v2 0.0s done
+#11 DONE 0.1s

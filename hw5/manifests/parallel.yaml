@@ -1,0 +1,27 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: parallel
+  namespace: hw5
+spec:
+  completionMode: Indexed
+  completions: 4
+  parallelism: 4
+  backoffLimit: 4
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: compute
+          image: hh-skills-hw5:v2
+          imagePullPolicy: Never
+          args: [worker]
+          envFrom:
+            - secretRef: {name: s3-credentials}
+            - configMapRef: {name: s3-settings}
+          env:
+            - name: RUN_ID
+              value: replace-by-script
+          resources:
+            requests: {cpu: 250m, memory: 64Mi}
+            limits: {cpu: "1", memory: 256Mi}
