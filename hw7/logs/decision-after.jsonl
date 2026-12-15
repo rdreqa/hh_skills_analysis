@@ -1,0 +1,14 @@
+{"at": "2026-12-15T16:58:46.308+03:00", "event": "decision_ready", "mode": "whole", "model": "qwen2.5-1.5b-instruct-q4_k_m", "group": "hw7-decision"}
+{"at": "2026-12-15T16:58:46.407+03:00", "event": "inference_start", "vacancy_id": 106376802, "offset": 75, "partition": 0}
+{"at": "2026-12-15T16:58:48.203+03:00", "event": "answer_committed", "vacancy_id": 106376802, "offset": 75, "next_offset": 76, "grade": "middle", "work_format": "гибрид", "inference_seconds": 1.7544, "total_seconds": 1.7965}
+{"at": "2026-12-15T16:58:48.205+03:00", "event": "inference_start", "vacancy_id": 106356557, "offset": 76, "partition": 0}
+{"at": "2026-12-15T16:58:57.600+03:00", "event": "answer_committed", "vacancy_id": 106356557, "offset": 76, "next_offset": 77, "grade": "middle", "work_format": "удалённо", "inference_seconds": 9.3469, "total_seconds": 9.3954}
+{"at": "2026-12-15T16:58:57.602+03:00", "event": "inference_start", "vacancy_id": 106348933, "offset": 77, "partition": 0}
+{"at": "2026-12-15T16:59:02.116+03:00", "event": "answer_committed", "vacancy_id": 106348933, "offset": 77, "next_offset": 78, "grade": "middle", "work_format": "офис", "inference_seconds": 4.3219, "total_seconds": 4.5148}
+{"at": "2026-12-15T16:59:02.508+03:00", "event": "inference_start", "vacancy_id": 106345014, "offset": 78, "partition": 0}
+{"at": "2026-12-15T16:59:07.856+03:00", "event": "answer_committed", "vacancy_id": 106345014, "offset": 78, "next_offset": 79, "grade": "middle", "work_format": "гибрид", "inference_seconds": 5.2506, "total_seconds": 5.3483}
+{"at": "2026-12-15T16:59:07.858+03:00", "event": "inference_start", "vacancy_id": 106326310, "offset": 79, "partition": 0}
+{"at": "2026-12-15T16:59:11.908+03:00", "event": "answer_committed", "vacancy_id": 106326310, "offset": 79, "next_offset": 80, "grade": "senior", "work_format": "офис", "inference_seconds": 3.8066, "total_seconds": 4.0499}
+{"at": "2026-12-15T16:59:11.909+03:00", "event": "inference_start", "vacancy_id": 106322797, "offset": 80, "partition": 0}
+{"at": "2026-12-15T16:59:20.855+03:00", "event": "answer_committed", "vacancy_id": 106322797, "offset": 80, "next_offset": 81, "grade": "middle", "work_format": "гибрид", "inference_seconds": 8.6653, "total_seconds": 8.9466}
+{"at": "2026-12-15T16:59:20.857+03:00", "event": "inference_start", "vacancy_id": 106322085, "offset": 81, "partition": 0}

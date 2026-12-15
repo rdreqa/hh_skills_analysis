@@ -1,0 +1,43 @@
+
+2026-12-15T16:48:10.459+03:00 before_consumption
+$ kafka-consumer-groups --bootstrap-server kafka:29092 --describe --group hw7-decision
+
+Error: Consumer group 'hw7-decision' does not exist.
+
+2026-12-15T16:56:41.285+03:00 after_kill
+$ kafka-consumer-groups --bootstrap-server kafka:29092 --describe --group hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+
+Consumer group 'hw7-decision' has no active members.
+
+2026-12-15T16:58:41.280+03:00 before_restart
+$ kafka-consumer-groups --bootstrap-server kafka:29092 --describe --group hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+
+Consumer group 'hw7-decision' has no active members.
+
+2026-12-15T17:05:28.487+03:00 infrastructure_recovery
+$ kafka-consumer-groups --bootstrap-server kafka:29092 --describe --group hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          81              150             69              -               -               -
+
+Consumer group 'hw7-decision' has no active members.
+
+2026-12-15T17:07:54.381+03:00 infrastructure_recovery
+$ kafka-consumer-groups --bootstrap-server kafka:29092 --describe --group hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          83              150             67              -               -               -
+
+Consumer group 'hw7-decision' has no active members.
+
+2026-12-15T17:10:30.917+03:00 finished
+$ kafka-consumer-groups --bootstrap-server kafka:29092 --describe --group hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-787912a0-88d0-47a6-b292-839391d291a2 /172.18.0.1     rdkafka

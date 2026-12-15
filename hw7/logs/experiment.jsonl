@@ -1,0 +1,129 @@
+{"at": "2026-12-15T16:48:13.279+03:00", "event": "lag", "phase": "before_consumption", "next_offset": 0, "log_end_offset": 150, "lag": 150}
+{"at": "2026-12-15T16:48:18.375+03:00", "event": "lag", "phase": "running_before", "next_offset": 0, "log_end_offset": 150, "lag": 150}
+{"at": "2026-12-15T16:48:23.535+03:00", "event": "lag", "phase": "running_before", "next_offset": 1, "log_end_offset": 150, "lag": 149}
+{"at": "2026-12-15T16:48:28.614+03:00", "event": "lag", "phase": "running_before", "next_offset": 2, "log_end_offset": 150, "lag": 148}
+{"at": "2026-12-15T16:48:33.748+03:00", "event": "lag", "phase": "running_before", "next_offset": 3, "log_end_offset": 150, "lag": 147}
+{"at": "2026-12-15T16:48:38.797+03:00", "event": "lag", "phase": "running_before", "next_offset": 4, "log_end_offset": 150, "lag": 146}
+{"at": "2026-12-15T16:48:43.938+03:00", "event": "lag", "phase": "running_before", "next_offset": 4, "log_end_offset": 150, "lag": 146}
+{"at": "2026-12-15T16:48:48.967+03:00", "event": "lag", "phase": "running_before", "next_offset": 4, "log_end_offset": 150, "lag": 146}
+{"at": "2026-12-15T16:48:54.174+03:00", "event": "lag", "phase": "running_before", "next_offset": 5, "log_end_offset": 150, "lag": 145}
+{"at": "2026-12-15T16:48:59.311+03:00", "event": "lag", "phase": "running_before", "next_offset": 6, "log_end_offset": 150, "lag": 144}
+{"at": "2026-12-15T16:49:04.407+03:00", "event": "lag", "phase": "running_before", "next_offset": 7, "log_end_offset": 150, "lag": 143}
+{"at": "2026-12-15T16:49:09.458+03:00", "event": "lag", "phase": "running_before", "next_offset": 7, "log_end_offset": 150, "lag": 143}
+{"at": "2026-12-15T16:49:14.564+03:00", "event": "lag", "phase": "running_before", "next_offset": 8, "log_end_offset": 150, "lag": 142}
+{"at": "2026-12-15T16:49:19.602+03:00", "event": "lag", "phase": "running_before", "next_offset": 9, "log_end_offset": 150, "lag": 141}
+{"at": "2026-12-15T16:49:24.685+03:00", "event": "lag", "phase": "running_before", "next_offset": 10, "log_end_offset": 150, "lag": 140}
+{"at": "2026-12-15T16:49:29.816+03:00", "event": "lag", "phase": "running_before", "next_offset": 10, "log_end_offset": 150, "lag": 140}
+{"at": "2026-12-15T16:49:34.906+03:00", "event": "lag", "phase": "running_before", "next_offset": 11, "log_end_offset": 150, "lag": 139}
+{"at": "2026-12-15T16:49:40.006+03:00", "event": "lag", "phase": "running_before", "next_offset": 11, "log_end_offset": 150, "lag": 139}
+{"at": "2026-12-15T16:49:45.090+03:00", "event": "lag", "phase": "running_before", "next_offset": 12, "log_end_offset": 150, "lag": 138}
+{"at": "2026-12-15T16:49:50.340+03:00", "event": "lag", "phase": "running_before", "next_offset": 13, "log_end_offset": 150, "lag": 137}
+{"at": "2026-12-15T16:49:55.402+03:00", "event": "lag", "phase": "running_before", "next_offset": 13, "log_end_offset": 150, "lag": 137}
+{"at": "2026-12-15T16:50:00.492+03:00", "event": "lag", "phase": "running_before", "next_offset": 14, "log_end_offset": 150, "lag": 136}
+{"at": "2026-12-15T16:50:06.109+03:00", "event": "lag", "phase": "running_before", "next_offset": 15, "log_end_offset": 150, "lag": 135}
+{"at": "2026-12-15T16:50:11.197+03:00", "event": "lag", "phase": "running_before", "next_offset": 16, "log_end_offset": 150, "lag": 134}
+{"at": "2026-12-15T16:50:16.309+03:00", "event": "lag", "phase": "running_before", "next_offset": 17, "log_end_offset": 150, "lag": 133}
+{"at": "2026-12-15T16:50:21.458+03:00", "event": "lag", "phase": "running_before", "next_offset": 17, "log_end_offset": 150, "lag": 133}
+{"at": "2026-12-15T16:50:26.495+03:00", "event": "lag", "phase": "running_before", "next_offset": 18, "log_end_offset": 150, "lag": 132}
+{"at": "2026-12-15T16:50:31.668+03:00", "event": "lag", "phase": "running_before", "next_offset": 19, "log_end_offset": 150, "lag": 131}
+{"at": "2026-12-15T16:50:36.741+03:00", "event": "lag", "phase": "running_before", "next_offset": 20, "log_end_offset": 150, "lag": 130}
+{"at": "2026-12-15T16:50:42.103+03:00", "event": "lag", "phase": "running_before", "next_offset": 21, "log_end_offset": 150, "lag": 129}
+{"at": "2026-12-15T16:50:47.179+03:00", "event": "lag", "phase": "running_before", "next_offset": 22, "log_end_offset": 150, "lag": 128}
+{"at": "2026-12-15T16:50:52.250+03:00", "event": "lag", "phase": "running_before", "next_offset": 22, "log_end_offset": 150, "lag": 128}
+{"at": "2026-12-15T16:50:57.312+03:00", "event": "lag", "phase": "running_before", "next_offset": 23, "log_end_offset": 150, "lag": 127}
+{"at": "2026-12-15T16:51:02.350+03:00", "event": "lag", "phase": "running_before", "next_offset": 24, "log_end_offset": 150, "lag": 126}
+{"at": "2026-12-15T16:51:07.414+03:00", "event": "lag", "phase": "running_before", "next_offset": 25, "log_end_offset": 150, "lag": 125}
+{"at": "2026-12-15T16:51:12.498+03:00", "event": "lag", "phase": "running_before", "next_offset": 26, "log_end_offset": 150, "lag": 124}
+{"at": "2026-12-15T16:51:17.615+03:00", "event": "lag", "phase": "running_before", "next_offset": 27, "log_end_offset": 150, "lag": 123}
+{"at": "2026-12-15T16:51:22.688+03:00", "event": "lag", "phase": "running_before", "next_offset": 27, "log_end_offset": 150, "lag": 123}
+{"at": "2026-12-15T16:51:27.833+03:00", "event": "lag", "phase": "running_before", "next_offset": 28, "log_end_offset": 150, "lag": 122}
+{"at": "2026-12-15T16:51:32.984+03:00", "event": "lag", "phase": "running_before", "next_offset": 29, "log_end_offset": 150, "lag": 121}
+{"at": "2026-12-15T16:51:38.061+03:00", "event": "lag", "phase": "running_before", "next_offset": 29, "log_end_offset": 150, "lag": 121}
+{"at": "2026-12-15T16:51:43.129+03:00", "event": "lag", "phase": "running_before", "next_offset": 30, "log_end_offset": 150, "lag": 120}
+{"at": "2026-12-15T16:51:48.218+03:00", "event": "lag", "phase": "running_before", "next_offset": 31, "log_end_offset": 150, "lag": 119}
+{"at": "2026-12-15T16:51:53.381+03:00", "event": "lag", "phase": "running_before", "next_offset": 32, "log_end_offset": 150, "lag": 118}
+{"at": "2026-12-15T16:51:58.485+03:00", "event": "lag", "phase": "running_before", "next_offset": 33, "log_end_offset": 150, "lag": 117}
+{"at": "2026-12-15T16:52:03.624+03:00", "event": "lag", "phase": "running_before", "next_offset": 34, "log_end_offset": 150, "lag": 116}
+{"at": "2026-12-15T16:52:08.803+03:00", "event": "lag", "phase": "running_before", "next_offset": 35, "log_end_offset": 150, "lag": 115}
+{"at": "2026-12-15T16:52:13.877+03:00", "event": "lag", "phase": "running_before", "next_offset": 36, "log_end_offset": 150, "lag": 114}
+{"at": "2026-12-15T16:52:18.968+03:00", "event": "lag", "phase": "running_before", "next_offset": 37, "log_end_offset": 150, "lag": 113}
+{"at": "2026-12-15T16:52:24.027+03:00", "event": "lag", "phase": "running_before", "next_offset": 37, "log_end_offset": 150, "lag": 113}
+{"at": "2026-12-15T16:52:29.120+03:00", "event": "lag", "phase": "running_before", "next_offset": 38, "log_end_offset": 150, "lag": 112}
+{"at": "2026-12-15T16:52:34.225+03:00", "event": "lag", "phase": "running_before", "next_offset": 39, "log_end_offset": 150, "lag": 111}
+{"at": "2026-12-15T16:52:39.298+03:00", "event": "lag", "phase": "running_before", "next_offset": 39, "log_end_offset": 150, "lag": 111}
+{"at": "2026-12-15T16:52:44.367+03:00", "event": "lag", "phase": "running_before", "next_offset": 40, "log_end_offset": 150, "lag": 110}
+{"at": "2026-12-15T16:52:49.588+03:00", "event": "lag", "phase": "running_before", "next_offset": 40, "log_end_offset": 150, "lag": 110}
+{"at": "2026-12-15T16:52:54.834+03:00", "event": "lag", "phase": "running_before", "next_offset": 41, "log_end_offset": 150, "lag": 109}
+{"at": "2026-12-15T16:52:59.986+03:00", "event": "lag", "phase": "running_before", "next_offset": 42, "log_end_offset": 150, "lag": 108}
+{"at": "2026-12-15T16:53:05.057+03:00", "event": "lag", "phase": "running_before", "next_offset": 42, "log_end_offset": 150, "lag": 108}
+{"at": "2026-12-15T16:53:10.123+03:00", "event": "lag", "phase": "running_before", "next_offset": 43, "log_end_offset": 150, "lag": 107}
+{"at": "2026-12-15T16:53:15.200+03:00", "event": "lag", "phase": "running_before", "next_offset": 43, "log_end_offset": 150, "lag": 107}
+{"at": "2026-12-15T16:53:20.274+03:00", "event": "lag", "phase": "running_before", "next_offset": 44, "log_end_offset": 150, "lag": 106}
+{"at": "2026-12-15T16:53:25.340+03:00", "event": "lag", "phase": "running_before", "next_offset": 45, "log_end_offset": 150, "lag": 105}
+{"at": "2026-12-15T16:53:30.403+03:00", "event": "lag", "phase": "running_before", "next_offset": 45, "log_end_offset": 150, "lag": 105}
+{"at": "2026-12-15T16:53:35.477+03:00", "event": "lag", "phase": "running_before", "next_offset": 47, "log_end_offset": 150, "lag": 103}
+{"at": "2026-12-15T16:53:40.536+03:00", "event": "lag", "phase": "running_before", "next_offset": 48, "log_end_offset": 150, "lag": 102}
+{"at": "2026-12-15T16:53:45.626+03:00", "event": "lag", "phase": "running_before", "next_offset": 49, "log_end_offset": 150, "lag": 101}
+{"at": "2026-12-15T16:53:50.683+03:00", "event": "lag", "phase": "running_before", "next_offset": 50, "log_end_offset": 150, "lag": 100}
+{"at": "2026-12-15T16:53:55.754+03:00", "event": "lag", "phase": "running_before", "next_offset": 51, "log_end_offset": 150, "lag": 99}
+{"at": "2026-12-15T16:54:00.841+03:00", "event": "lag", "phase": "running_before", "next_offset": 52, "log_end_offset": 150, "lag": 98}
+{"at": "2026-12-15T16:54:05.905+03:00", "event": "lag", "phase": "running_before", "next_offset": 53, "log_end_offset": 150, "lag": 97}
+{"at": "2026-12-15T16:54:11.021+03:00", "event": "lag", "phase": "running_before", "next_offset": 54, "log_end_offset": 150, "lag": 96}
+{"at": "2026-12-15T16:54:16.078+03:00", "event": "lag", "phase": "running_before", "next_offset": 54, "log_end_offset": 150, "lag": 96}
+{"at": "2026-12-15T16:54:21.171+03:00", "event": "lag", "phase": "running_before", "next_offset": 55, "log_end_offset": 150, "lag": 95}
+{"at": "2026-12-15T16:54:26.307+03:00", "event": "lag", "phase": "running_before", "next_offset": 56, "log_end_offset": 150, "lag": 94}
+{"at": "2026-12-15T16:54:31.732+03:00", "event": "lag", "phase": "running_before", "next_offset": 57, "log_end_offset": 150, "lag": 93}
+{"at": "2026-12-15T16:54:37.083+03:00", "event": "lag", "phase": "running_before", "next_offset": 57, "log_end_offset": 150, "lag": 93}
+{"at": "2026-12-15T16:54:42.179+03:00", "event": "lag", "phase": "running_before", "next_offset": 58, "log_end_offset": 150, "lag": 92}
+{"at": "2026-12-15T16:54:47.268+03:00", "event": "lag", "phase": "running_before", "next_offset": 58, "log_end_offset": 150, "lag": 92}
+{"at": "2026-12-15T16:54:52.355+03:00", "event": "lag", "phase": "running_before", "next_offset": 59, "log_end_offset": 150, "lag": 91}
+{"at": "2026-12-15T16:54:57.431+03:00", "event": "lag", "phase": "running_before", "next_offset": 59, "log_end_offset": 150, "lag": 91}
+{"at": "2026-12-15T16:55:02.549+03:00", "event": "lag", "phase": "running_before", "next_offset": 60, "log_end_offset": 150, "lag": 90}
+{"at": "2026-12-15T16:55:07.786+03:00", "event": "lag", "phase": "running_before", "next_offset": 61, "log_end_offset": 150, "lag": 89}
+{"at": "2026-12-15T16:55:12.859+03:00", "event": "lag", "phase": "running_before", "next_offset": 62, "log_end_offset": 150, "lag": 88}
+{"at": "2026-12-15T16:55:17.912+03:00", "event": "lag", "phase": "running_before", "next_offset": 63, "log_end_offset": 150, "lag": 87}
+{"at": "2026-12-15T16:55:22.977+03:00", "event": "lag", "phase": "running_before", "next_offset": 63, "log_end_offset": 150, "lag": 87}
+{"at": "2026-12-15T16:55:28.095+03:00", "event": "lag", "phase": "running_before", "next_offset": 64, "log_end_offset": 150, "lag": 86}
+{"at": "2026-12-15T16:55:33.176+03:00", "event": "lag", "phase": "running_before", "next_offset": 64, "log_end_offset": 150, "lag": 86}
+{"at": "2026-12-15T16:55:38.391+03:00", "event": "lag", "phase": "running_before", "next_offset": 65, "log_end_offset": 150, "lag": 85}
+{"at": "2026-12-15T16:55:43.539+03:00", "event": "lag", "phase": "running_before", "next_offset": 66, "log_end_offset": 150, "lag": 84}
+{"at": "2026-12-15T16:55:48.958+03:00", "event": "lag", "phase": "running_before", "next_offset": 66, "log_end_offset": 150, "lag": 84}
+{"at": "2026-12-15T16:55:54.120+03:00", "event": "lag", "phase": "running_before", "next_offset": 67, "log_end_offset": 150, "lag": 83}
+{"at": "2026-12-15T16:55:59.505+03:00", "event": "lag", "phase": "running_before", "next_offset": 68, "log_end_offset": 150, "lag": 82}
+{"at": "2026-12-15T16:56:04.843+03:00", "event": "lag", "phase": "running_before", "next_offset": 69, "log_end_offset": 150, "lag": 81}
+{"at": "2026-12-15T16:56:09.962+03:00", "event": "lag", "phase": "running_before", "next_offset": 70, "log_end_offset": 150, "lag": 80}
+{"at": "2026-12-15T16:56:15.268+03:00", "event": "lag", "phase": "running_before", "next_offset": 70, "log_end_offset": 150, "lag": 80}
+{"at": "2026-12-15T16:56:20.442+03:00", "event": "lag", "phase": "running_before", "next_offset": 71, "log_end_offset": 150, "lag": 79}
+{"at": "2026-12-15T16:56:25.580+03:00", "event": "lag", "phase": "running_before", "next_offset": 72, "log_end_offset": 150, "lag": 78}
+{"at": "2026-12-15T16:56:30.637+03:00", "event": "lag", "phase": "running_before", "next_offset": 73, "log_end_offset": 150, "lag": 77}
+{"at": "2026-12-15T16:56:35.793+03:00", "event": "lag", "phase": "running_before", "next_offset": 74, "log_end_offset": 150, "lag": 76}
+{"at": "2026-12-15T16:56:41.054+03:00", "event": "lag", "phase": "running_before", "next_offset": 74, "log_end_offset": 150, "lag": 76}
+{"at": "2026-12-15T16:56:41.285+03:00", "event": "forced_stop", "signal": "SIGKILL", "exit_code": -9, "pid": 2492, "seen_offset": 75, "vacancy_id": 106376802}
+{"at": "2026-12-15T16:56:49.186+03:00", "event": "lag", "phase": "after_kill", "next_offset": 75, "log_end_offset": 150, "lag": 75}
+{"at": "2026-12-15T16:58:44.710+03:00", "event": "lag", "phase": "before_restart", "next_offset": 75, "log_end_offset": 150, "lag": 75}
+{"at": "2026-12-15T16:58:44.720+03:00", "event": "decision_restarted", "pid": 2996, "next_offset_expected": 75, "paused_seconds": 123.448}
+{"at": "2026-12-15T16:58:46.436+03:00", "event": "resume_verified", "offset": 75, "vacancy_id": 106376802}
+{"at": "2026-12-15T16:58:49.887+03:00", "event": "lag", "phase": "running_after", "next_offset": 76, "log_end_offset": 150, "lag": 74}
+{"at": "2026-12-15T16:58:55.243+03:00", "event": "lag", "phase": "running_after", "next_offset": 76, "log_end_offset": 150, "lag": 74}
+{"at": "2026-12-15T16:59:00.412+03:00", "event": "lag", "phase": "running_after", "next_offset": 77, "log_end_offset": 150, "lag": 73}
+{"at": "2026-12-15T16:59:05.641+03:00", "event": "lag", "phase": "running_after", "next_offset": 78, "log_end_offset": 150, "lag": 72}
+{"at": "2026-12-15T16:59:10.921+03:00", "event": "lag", "phase": "running_after", "next_offset": 79, "log_end_offset": 150, "lag": 71}
+{"at": "2026-12-15T16:59:15.986+03:00", "event": "lag", "phase": "running_after", "next_offset": 80, "log_end_offset": 150, "lag": 70}
+{"at": "2026-12-15T16:59:21.189+03:00", "event": "lag", "phase": "running_after", "next_offset": 81, "log_end_offset": 150, "lag": 69}
+{"at": "2026-12-15T16:59:26.827+03:00", "event": "lag", "phase": "running_after", "next_offset": 81, "log_end_offset": 150, "lag": 69}
+%3|1797343171.838|FAIL|rdkafka#consumer-114| [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Connection refused (after 0ms in state CONNECT)
+%3|1797343171.893|FAIL|rdkafka#consumer-114| [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/experiment.py", line 267, in <module>
+    run(args.mode, args.resume_published)
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/experiment.py", line 226, in run
+    capture_lag(samples, "running_after")
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/experiment.py", line 95, in capture_lag
+    item = {"at": now(), "phase": label, **status(DECISION_GROUP, VACANCIES)}
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/common.py", line 74, in status
+    low, high = client.get_watermark_offsets(partition, timeout=10)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cimpl.KafkaException: KafkaError{code=_ALL_BROKERS_DOWN,val=-187,str="Failed to get watermark offsets: Local: All broker connections are down"}

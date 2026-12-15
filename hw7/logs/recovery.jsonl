@@ -1,0 +1,54 @@
+{"at": "2026-12-15T17:05:32.845+03:00", "event": "lag", "phase": "infrastructure_recovery", "next_offset": 81, "log_end_offset": 150, "lag": 69}
+{"at": "2026-12-15T17:05:32.845+03:00", "event": "infrastructure_recovery", "attempt": 1, "broker_offset": 81, "paused_after_answer": "2026-12-15T16:59:20.855+03:00", "next_process_at": "2026-12-15T17:05:32.845+03:00"}
+{"at": "2026-12-15T17:05:32.879+03:00", "event": "recovery_processes", "sink_pid": 3958, "decision_pid": 3959}
+{"at": "2026-12-15T17:05:38.005+03:00", "event": "lag", "phase": "running_after", "next_offset": 81, "log_end_offset": 150, "lag": 69}
+{"at": "2026-12-15T17:05:43.380+03:00", "event": "lag", "phase": "running_after", "next_offset": 81, "log_end_offset": 150, "lag": 69}
+{"at": "2026-12-15T17:05:52.724+03:00", "event": "lag", "phase": "running_after", "next_offset": 81, "log_end_offset": 150, "lag": 69}
+{"at": "2026-12-15T17:06:03.126+03:00", "event": "lag", "phase": "running_after", "next_offset": 82, "log_end_offset": 150, "lag": 68}
+{"at": "2026-12-15T17:06:11.187+03:00", "event": "lag", "phase": "running_after", "next_offset": 82, "log_end_offset": 150, "lag": 68}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/recover_experiment.py", line 115, in <module>
+    main()
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/recover_experiment.py", line 58, in main
+    ensure_running(sink, sink_log)
+  File "/Users/egor/PycharmProjects/hh_skills_analysis/hw7/src/experiment.py", line 81, in ensure_running
+    raise RuntimeError(f"Service exited {process.returncode}; see {log_path}")
+RuntimeError: Service exited 1; see /Users/egor/PycharmProjects/hh_skills_analysis/hw7/logs/sink-recovery-01.jsonl
+{"at": "2026-12-15T17:07:56.288+03:00", "event": "lag", "phase": "infrastructure_recovery", "next_offset": 83, "log_end_offset": 150, "lag": 67}
+{"at": "2026-12-15T17:07:56.288+03:00", "event": "infrastructure_recovery", "attempt": 2, "broker_offset": 83, "paused_after_answer": "2026-12-15T17:06:12.009+03:00", "next_process_at": "2026-12-15T17:07:56.288+03:00"}
+{"at": "2026-12-15T17:07:56.297+03:00", "event": "recovery_processes", "sink_pid": 4072, "decision_pid": 4073}
+{"at": "2026-12-15T17:08:01.330+03:00", "event": "lag", "phase": "running_after", "next_offset": 85, "log_end_offset": 150, "lag": 65}
+{"at": "2026-12-15T17:08:06.424+03:00", "event": "lag", "phase": "running_after", "next_offset": 88, "log_end_offset": 150, "lag": 62}
+{"at": "2026-12-15T17:08:11.483+03:00", "event": "lag", "phase": "running_after", "next_offset": 90, "log_end_offset": 150, "lag": 60}
+{"at": "2026-12-15T17:08:16.546+03:00", "event": "lag", "phase": "running_after", "next_offset": 93, "log_end_offset": 150, "lag": 57}
+{"at": "2026-12-15T17:08:21.658+03:00", "event": "lag", "phase": "running_after", "next_offset": 95, "log_end_offset": 150, "lag": 55}
+{"at": "2026-12-15T17:08:26.738+03:00", "event": "lag", "phase": "running_after", "next_offset": 98, "log_end_offset": 150, "lag": 52}
+{"at": "2026-12-15T17:08:31.789+03:00", "event": "lag", "phase": "running_after", "next_offset": 100, "log_end_offset": 150, "lag": 50}
+{"at": "2026-12-15T17:08:37.024+03:00", "event": "lag", "phase": "running_after", "next_offset": 103, "log_end_offset": 150, "lag": 47}
+{"at": "2026-12-15T17:08:42.108+03:00", "event": "lag", "phase": "running_after", "next_offset": 106, "log_end_offset": 150, "lag": 44}
+{"at": "2026-12-15T17:08:47.350+03:00", "event": "lag", "phase": "running_after", "next_offset": 108, "log_end_offset": 150, "lag": 42}
+{"at": "2026-12-15T17:08:52.430+03:00", "event": "lag", "phase": "running_after", "next_offset": 110, "log_end_offset": 150, "lag": 40}
+{"at": "2026-12-15T17:08:57.574+03:00", "event": "lag", "phase": "running_after", "next_offset": 112, "log_end_offset": 150, "lag": 38}
+{"at": "2026-12-15T17:09:02.709+03:00", "event": "lag", "phase": "running_after", "next_offset": 114, "log_end_offset": 150, "lag": 36}
+{"at": "2026-12-15T17:09:07.806+03:00", "event": "lag", "phase": "running_after", "next_offset": 117, "log_end_offset": 150, "lag": 33}
+{"at": "2026-12-15T17:09:12.911+03:00", "event": "lag", "phase": "running_after", "next_offset": 120, "log_end_offset": 150, "lag": 30}
+{"at": "2026-12-15T17:09:18.037+03:00", "event": "lag", "phase": "running_after", "next_offset": 122, "log_end_offset": 150, "lag": 28}
+{"at": "2026-12-15T17:09:23.134+03:00", "event": "lag", "phase": "running_after", "next_offset": 125, "log_end_offset": 150, "lag": 25}
+{"at": "2026-12-15T17:09:28.214+03:00", "event": "lag", "phase": "running_after", "next_offset": 126, "log_end_offset": 150, "lag": 24}
+{"at": "2026-12-15T17:09:33.324+03:00", "event": "lag", "phase": "running_after", "next_offset": 129, "log_end_offset": 150, "lag": 21}
+{"at": "2026-12-15T17:09:38.427+03:00", "event": "lag", "phase": "running_after", "next_offset": 131, "log_end_offset": 150, "lag": 19}
+{"at": "2026-12-15T17:09:43.656+03:00", "event": "lag", "phase": "running_after", "next_offset": 133, "log_end_offset": 150, "lag": 17}
+{"at": "2026-12-15T17:09:48.762+03:00", "event": "lag", "phase": "running_after", "next_offset": 135, "log_end_offset": 150, "lag": 15}
+{"at": "2026-12-15T17:09:54.015+03:00", "event": "lag", "phase": "running_after", "next_offset": 137, "log_end_offset": 150, "lag": 13}
+{"at": "2026-12-15T17:09:59.399+03:00", "event": "lag", "phase": "running_after", "next_offset": 139, "log_end_offset": 150, "lag": 11}
+{"at": "2026-12-15T17:10:04.433+03:00", "event": "lag", "phase": "running_after", "next_offset": 141, "log_end_offset": 150, "lag": 9}
+{"at": "2026-12-15T17:10:09.670+03:00", "event": "lag", "phase": "running_after", "next_offset": 143, "log_end_offset": 150, "lag": 7}
+{"at": "2026-12-15T17:10:14.783+03:00", "event": "lag", "phase": "running_after", "next_offset": 145, "log_end_offset": 150, "lag": 5}
+{"at": "2026-12-15T17:10:20.139+03:00", "event": "lag", "phase": "running_after", "next_offset": 146, "log_end_offset": 150, "lag": 4}
+{"at": "2026-12-15T17:10:25.404+03:00", "event": "lag", "phase": "running_after", "next_offset": 148, "log_end_offset": 150, "lag": 2}
+{"at": "2026-12-15T17:10:30.512+03:00", "event": "lag", "phase": "running_after", "next_offset": 150, "log_end_offset": 150, "lag": 0}
+{"at": "2026-12-15T17:10:32.945+03:00", "event": "lag", "phase": "finished", "next_offset": 150, "log_end_offset": 150, "lag": 0}
+{"at": "2026-12-15T17:10:34.413+03:00", "event": "iceberg_readback", "table": "hh.hw7_answers", "location": "s3://hh-hw6-iceberg/warehouse/hh/hw7_answers", "metadata": "s3://hh-hw6-iceberg/warehouse/hh/hw7_answers/metadata/00127-ae57b1d2-4ab8-4667-a92a-770c7e8d4f42.metadata.json", "snapshot_id": 6540004766148811564, "columns": ["vacancy_id", "grade", "work_format", "model", "answered_at"], "sent": 150, "stored": 150, "unique_ids": 150, "missing": [], "extra": [], "duplicate_ids": [], "grades": {"middle": 135, "junior": 5, "lead": 1, "senior": 9}, "work_formats": {"офис": 53, "удалённо": 57, "гибрид": 40}, "parquet_files": 127, "catalog": "hw6/catalog/hw6.sqlite"}
+{"at": "2026-12-15T17:10:35.958+03:00", "event": "experiment_passed", "model": "qwen2.5-1.5b-instruct-q4_k_m", "records": 150, "pause_seconds": 123.448, "active_vacancies_per_min": 12.41, "kafka_committed_answers": 150, "iceberg_rows": 150}
